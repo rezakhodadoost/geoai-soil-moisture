@@ -1,15 +1,3 @@
-"""
-WP6: Dedicated Evaluation and Visualization for Saturated Soil Moisture Regime (y >= Q75).
-Evaluates hydrological event-detection capabilities:
-- Critical Success Index (CSI)
-- Probability of Detection (POD)
-- False Alarm Ratio (FAR)
-- Regime-specific IoU, F1-Score, and Cohen's Kappa
-Outputs:
-- reports/exp6_saturated_regime_metrics.csv
-- reports/figures/fig8_saturated_regime_analysis.png
-"""
-
 import os
 import numpy as np
 import pandas as pd

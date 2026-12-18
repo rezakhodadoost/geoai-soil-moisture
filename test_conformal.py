@@ -1,8 +1,3 @@
-"""
-Test script for Conformalized Quantile Regression pipeline.
-Verifies finite-sample coverage guarantee on test set.
-"""
-
 import numpy as np
 from src.models.conformal import ConformalQuantileRegressor
 from src.evaluation.uncertainty_metrics import compute_uncertainty_metrics
